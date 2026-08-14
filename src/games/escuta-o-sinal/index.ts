@@ -1,0 +1,1 @@
+export { EscutaOSinalGame } from './EscutaOSinalGame';

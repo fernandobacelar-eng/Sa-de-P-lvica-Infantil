@@ -27,8 +27,8 @@ export function ResultsScreen({ totalStars, maxStars, roundHistory, onReplay, on
   return (
     <View style={styles.container}>
       <View style={styles.charactersRow}>
-        <Bixiguinha size={80} waving />
-        <Intestinildo size={80} />
+        <Bixiguinha size={90} pose="feliz" />
+        <Intestinildo size={90} pose="feliz" />
       </View>
 
       <Text style={styles.title}>Vocês escutaram o corpo!</Text>

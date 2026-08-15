@@ -56,9 +56,9 @@ export function CharacterButton({ character, isActive, nudgeSignal, celebrate, o
       <Animated.View style={{ transform: [{ scale: bounce }, { translateX }] }}>
         <View style={[styles.card, isActive && styles.cardActive]}>
           {character === 'bixiguinha' ? (
-            <Bixiguinha size={104} dimmed={!isActive} />
+            <Bixiguinha size={104} pose={celebrate ? 'feliz' : 'esperando'} dimmed={!isActive} />
           ) : (
-            <Intestinildo size={104} dimmed={!isActive} />
+            <Intestinildo size={104} pose={celebrate ? 'feliz' : 'esperando'} dimmed={!isActive} />
           )}
         </View>
       </Animated.View>
